@@ -11,4 +11,4 @@ Open a command prompt and go to the folder where you just extracted the file.
 
 # How to use
 
-
+* You can read this part in the readme section of this project.
