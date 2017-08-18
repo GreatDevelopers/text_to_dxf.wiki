@@ -1,0 +1,1 @@
+* [ezdxf](https://ezdxf.readthedocs.io) : It is being used in the core of this project. It's function is used to perform every task of making each type of entity.
