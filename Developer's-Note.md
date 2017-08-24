@@ -1,8 +1,8 @@
 ## Core Structure
 * /include  Functions and basic operations go here  
- * file_close.py  include code for closing all the open files  
- * file_open.py  includes code for opening the files
- * functions.py  includes functions  
+    * file_close.py  include code for closing all the open files  
+    * file_open.py  includes code for opening the files
+    * functions.py  includes functions  
 * /samples  includes sample files  
 * .gitignore  includes name of files to be ignored
 * LICENSE  contains the license
